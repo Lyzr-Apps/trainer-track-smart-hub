@@ -1,0 +1,230 @@
+{
+  "agent_name": "Progress Analyzer Agent",
+  "agent_id": "6986f043a2547cc9271e7d5c",
+  "agent_purpose": "progress_analysis",
+  "description": "Analyzes weekly progress metrics and provides actionable insights and recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "analysis_period": {
+        "start_date": "string",
+        "end_date": "string",
+        "weeks_analyzed": "number"
+      },
+      "metrics_summary": {
+        "weight_change_kg": "number",
+        "weight_change_percentage": "number",
+        "strength_improvements": [
+          {
+            "exercise": "string",
+            "improvement_percentage": "number"
+          }
+        ],
+        "body_measurements": {
+          "chest_cm_change": "number",
+          "waist_cm_change": "number",
+          "hips_cm_change": "number"
+        },
+        "adherence_rates": {
+          "workout_adherence": "number",
+          "nutrition_adherence": "number"
+        }
+      },
+      "trends": {
+        "positive": [
+          "string"
+        ],
+        "areas_of_concern": [
+          "string"
+        ]
+      },
+      "insights": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ],
+      "milestones_achieved": [
+        "string"
+      ],
+      "next_focus_areas": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "analysis_period": {
+        "start_date": "2024-01-01",
+        "end_date": "2024-01-28",
+        "weeks_analyzed": 4
+      },
+      "metrics_summary": {
+        "weight_change_kg": -2.3,
+        "weight_change_percentage": -2.8,
+        "strength_improvements": [
+          {
+            "exercise": "Bench Press",
+            "improvement_percentage": 12.5
+          },
+          {
+            "exercise": "Squat",
+            "improvement_percentage": 15.3
+          },
+          {
+            "exercise": "Deadlift",
+            "improvement_percentage": 8.7
+          }
+        ],
+        "body_measurements": {
+          "chest_cm_change": 1.5,
+          "waist_cm_change": -3.2,
+          "hips_cm_change": -2.1
+        },
+        "adherence_rates": {
+          "workout_adherence": 87.5,
+          "nutrition_adherence": 82.0
+        }
+      },
+      "trends": {
+        "positive": [
+          "Consistent weekly weight loss averaging 0.58kg per week",
+          "Progressive strength gains across all major compound lifts",
+          "Improving body composition with muscle gain in chest while reducing waist circumference",
+          "High workout adherence above 85% target threshold",
+          "Steady improvement in exercise form and technique"
+        ],
+        "areas_of_concern": [
+          "Nutrition adherence dropped to 78% in week 3, affecting recovery",
+          "Sleep quality reported as suboptimal in 40% of tracked days",
+          "Minor plateau in deadlift progress during week 4"
+        ]
+      },
+      "insights": [
+        "The correlation between nutrition adherence and strength gains is evident - weeks with 85%+ nutrition adherence showed 14% better strength improvements",
+        "Weight loss rate is sustainable and healthy at 0.6-0.7% of body weight per week, minimizing muscle loss risk",
+        "Chest measurements increasing while waist decreasing indicates successful body recomposition rather than just weight loss",
+        "Deadlift plateau coincides with reported lower back fatigue, suggesting potential need for deload or technique review",
+        "High workout adherence demonstrates strong commitment and habit formation"
+      ],
+      "recommendations": [
+        "Implement a strategic deload week for deadlifts to address the plateau and prevent overtraining",
+        "Focus on improving sleep hygiene with a consistent bedtime routine to enhance recovery",
+        "Increase protein intake by 15-20g daily to support continued muscle growth and strength gains",
+        "Consider adding mobility work for hip flexors and thoracic spine to improve deadlift mechanics",
+        "Maintain current caloric deficit as the pace of weight loss is optimal",
+        "Schedule meal prep on Sundays to improve nutrition adherence consistency"
+      ],
+      "milestones_achieved": [
+        "Reached 85%+ workout adherence for 4 consecutive weeks",
+        "Lost over 2kg while maintaining strength progression",
+        "Achieved 15% strength improvement in squat exercise",
+        "Reduced waist circumference by over 3cm",
+        "Completed first full month of consistent training"
+      ],
+      "next_focus_areas": [
+        "Optimize sleep quality to support recovery and performance",
+        "Break through the deadlift plateau with technique refinement",
+        "Increase nutrition adherence to 85%+ consistently",
+        "Develop upper body pulling strength to balance pressing movements",
+        "Establish sustainable meal preparation habits for long-term adherence"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Progress Analyzer Agent",
+      "timestamp": "2024-01-28T14:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:03:06.957855",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "analysis_period": {
+        "start_date": "2024-01-01",
+        "end_date": "2024-01-28",
+        "weeks_analyzed": 4
+      },
+      "metrics_summary": {
+        "weight_change_kg": -2.3,
+        "weight_change_percentage": -2.8,
+        "strength_improvements": [
+          {
+            "exercise": "Bench Press",
+            "improvement_percentage": 12.5
+          },
+          {
+            "exercise": "Squat",
+            "improvement_percentage": 15.3
+          },
+          {
+            "exercise": "Deadlift",
+            "improvement_percentage": 8.7
+          }
+        ],
+        "body_measurements": {
+          "chest_cm_change": 1.5,
+          "waist_cm_change": -3.2,
+          "hips_cm_change": -2.1
+        },
+        "adherence_rates": {
+          "workout_adherence": 87.5,
+          "nutrition_adherence": 82.0
+        }
+      },
+      "trends": {
+        "positive": [
+          "Consistent weekly weight loss averaging 0.58kg per week",
+          "Progressive strength gains across all major compound lifts",
+          "Improving body composition with muscle gain in chest while reducing waist circumference",
+          "High workout adherence above 85% target threshold",
+          "Steady improvement in exercise form and technique"
+        ],
+        "areas_of_concern": [
+          "Nutrition adherence dropped to 78% in week 3, affecting recovery",
+          "Sleep quality reported as suboptimal in 40% of tracked days",
+          "Minor plateau in deadlift progress during week 4"
+        ]
+      },
+      "insights": [
+        "The correlation between nutrition adherence and strength gains is evident - weeks with 85%+ nutrition adherence showed 14% better strength improvements",
+        "Weight loss rate is sustainable and healthy at 0.6-0.7% of body weight per week, minimizing muscle loss risk",
+        "Chest measurements increasing while waist decreasing indicates successful body recomposition rather than just weight loss",
+        "Deadlift plateau coincides with reported lower back fatigue, suggesting potential need for deload or technique review",
+        "High workout adherence demonstrates strong commitment and habit formation"
+      ],
+      "recommendations": [
+        "Implement a strategic deload week for deadlifts to address the plateau and prevent overtraining",
+        "Focus on improving sleep hygiene with a consistent bedtime routine to enhance recovery",
+        "Increase protein intake by 15-20g daily to support continued muscle growth and strength gains",
+        "Consider adding mobility work for hip flexors and thoracic spine to improve deadlift mechanics",
+        "Maintain current caloric deficit as the pace of weight loss is optimal",
+        "Schedule meal prep on Sundays to improve nutrition adherence consistency"
+      ],
+      "milestones_achieved": [
+        "Reached 85%+ workout adherence for 4 consecutive weeks",
+        "Lost over 2kg while maintaining strength progression",
+        "Achieved 15% strength improvement in squat exercise",
+        "Reduced waist circumference by over 3cm",
+        "Completed first full month of consistent training"
+      ],
+      "next_focus_areas": [
+        "Optimize sleep quality to support recovery and performance",
+        "Break through the deadlift plateau with technique refinement",
+        "Increase nutrition adherence to 85%+ consistently",
+        "Develop upper body pulling strength to balance pressing movements",
+        "Establish sustainable meal preparation habits for long-term adherence"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Progress Analyzer Agent",
+      "timestamp": "2024-01-28T14:30:00Z"
+    }
+  }
+}

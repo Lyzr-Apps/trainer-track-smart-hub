@@ -1,0 +1,184 @@
+{
+  "agent_name": "Nutrition Planner Agent",
+  "agent_id": "6986eff5e31e7bbb7ef45a02",
+  "agent_purpose": "nutrition_planning",
+  "description": "Calculates BMR, determines macro distribution, and generates personalized meal plans",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "bmr": "number",
+      "tdee": "number",
+      "target_calories": "number",
+      "macros": {
+        "protein_grams": "number",
+        "carbs_grams": "number",
+        "fats_grams": "number",
+        "protein_percentage": "number",
+        "carbs_percentage": "number",
+        "fats_percentage": "number"
+      },
+      "meal_plan": {
+        "breakfast": [
+          "string"
+        ],
+        "lunch": [
+          "string"
+        ],
+        "dinner": [
+          "string"
+        ],
+        "snacks": [
+          "string"
+        ]
+      },
+      "dietary_considerations": [
+        "string"
+      ],
+      "hydration_recommendation": "string",
+      "notes": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "bmr": 1650,
+      "tdee": 2310,
+      "target_calories": 2100,
+      "macros": {
+        "protein_grams": 150,
+        "carbs_grams": 210,
+        "fats_grams": 70,
+        "protein_percentage": 28,
+        "carbs_percentage": 40,
+        "fats_percentage": 32
+      },
+      "meal_plan": {
+        "breakfast": [
+          "3 whole eggs scrambled with spinach",
+          "1 cup oatmeal with berries",
+          "1 tablespoon almond butter",
+          "Black coffee or green tea"
+        ],
+        "lunch": [
+          "6 oz grilled chicken breast",
+          "1.5 cups brown rice",
+          "2 cups mixed vegetables (broccoli, carrots, peppers)",
+          "1 tablespoon olive oil dressing"
+        ],
+        "dinner": [
+          "6 oz salmon fillet",
+          "8 oz sweet potato",
+          "2 cups green salad with mixed greens",
+          "1 tablespoon avocado oil",
+          "Lemon and herbs for seasoning"
+        ],
+        "snacks": [
+          "Greek yogurt (1 cup, 0% fat) with 30g granola",
+          "1 medium apple with 2 tablespoons natural peanut butter",
+          "30g mixed nuts (almonds, walnuts, cashews)",
+          "Protein shake (25g whey protein with water)"
+        ]
+      },
+      "dietary_considerations": [
+        "Whole food focused with minimal processed items",
+        "Balanced macronutrient distribution across all meals",
+        "High fiber content from vegetables and whole grains",
+        "Omega-3 rich foods included for inflammation management",
+        "Flexible meal timing to support training schedule",
+        "Can substitute proteins based on preference (beef, turkey, tofu, tempeh)",
+        "Adjust carb timing around workouts for optimal performance"
+      ],
+      "hydration_recommendation": "Consume 3-4 liters of water daily, with additional 500-750ml per hour of exercise. Start each day with 500ml of water upon waking. Include electrolytes during intense training sessions exceeding 60 minutes.",
+      "notes": [
+        "This plan provides moderate caloric deficit for gradual fat loss while preserving muscle mass",
+        "Protein intake is set at 2.0g per kg body weight assuming 75kg client",
+        "Pre-workout: consume carb-rich snack 60-90 minutes before training",
+        "Post-workout: prioritize protein and carbs within 2 hours after exercise",
+        "Meal prep suggestion: cook proteins and grains in bulk on Sundays",
+        "Adjust portions based on hunger cues and weekly progress measurements",
+        "Re-evaluate caloric needs every 2-4 weeks based on weight changes",
+        "Include one flexible meal per week to support long-term adherence"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Nutrition Planner Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:02:49.347628",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "bmr": 1650,
+      "tdee": 2310,
+      "target_calories": 2100,
+      "macros": {
+        "protein_grams": 150,
+        "carbs_grams": 210,
+        "fats_grams": 70,
+        "protein_percentage": 28,
+        "carbs_percentage": 40,
+        "fats_percentage": 32
+      },
+      "meal_plan": {
+        "breakfast": [
+          "3 whole eggs scrambled with spinach",
+          "1 cup oatmeal with berries",
+          "1 tablespoon almond butter",
+          "Black coffee or green tea"
+        ],
+        "lunch": [
+          "6 oz grilled chicken breast",
+          "1.5 cups brown rice",
+          "2 cups mixed vegetables (broccoli, carrots, peppers)",
+          "1 tablespoon olive oil dressing"
+        ],
+        "dinner": [
+          "6 oz salmon fillet",
+          "8 oz sweet potato",
+          "2 cups green salad with mixed greens",
+          "1 tablespoon avocado oil",
+          "Lemon and herbs for seasoning"
+        ],
+        "snacks": [
+          "Greek yogurt (1 cup, 0% fat) with 30g granola",
+          "1 medium apple with 2 tablespoons natural peanut butter",
+          "30g mixed nuts (almonds, walnuts, cashews)",
+          "Protein shake (25g whey protein with water)"
+        ]
+      },
+      "dietary_considerations": [
+        "Whole food focused with minimal processed items",
+        "Balanced macronutrient distribution across all meals",
+        "High fiber content from vegetables and whole grains",
+        "Omega-3 rich foods included for inflammation management",
+        "Flexible meal timing to support training schedule",
+        "Can substitute proteins based on preference (beef, turkey, tofu, tempeh)",
+        "Adjust carb timing around workouts for optimal performance"
+      ],
+      "hydration_recommendation": "Consume 3-4 liters of water daily, with additional 500-750ml per hour of exercise. Start each day with 500ml of water upon waking. Include electrolytes during intense training sessions exceeding 60 minutes.",
+      "notes": [
+        "This plan provides moderate caloric deficit for gradual fat loss while preserving muscle mass",
+        "Protein intake is set at 2.0g per kg body weight assuming 75kg client",
+        "Pre-workout: consume carb-rich snack 60-90 minutes before training",
+        "Post-workout: prioritize protein and carbs within 2 hours after exercise",
+        "Meal prep suggestion: cook proteins and grains in bulk on Sundays",
+        "Adjust portions based on hunger cues and weekly progress measurements",
+        "Re-evaluate caloric needs every 2-4 weeks based on weight changes",
+        "Include one flexible meal per week to support long-term adherence"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Nutrition Planner Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  }
+}

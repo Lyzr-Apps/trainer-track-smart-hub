@@ -1,0 +1,122 @@
+{
+  "workflow_name": "TrainerTrack Fitness Management Platform",
+  "description": "AI-powered fitness management workflow coordinating assessment, nutrition, training, progress tracking, and reporting",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "plan_orchestrator_manager",
+      "type": "Agent",
+      "label": "Plan Orchestrator Manager",
+      "nodeCategory": "agent",
+      "agent_id": "6986f02bf5a1ea08fb05f674",
+      "agent_type": "Manager",
+      "managed_agents": [
+        "6986efd395535c4535914076",
+        "6986eff5e31e7bbb7ef45a02",
+        "6986f01214a9517b94c5d29b"
+      ]
+    },
+    {
+      "id": "assessment_generator",
+      "type": "Agent",
+      "label": "Assessment Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986efd395535c4535914076",
+      "agent_type": "Sub-Agent"
+    },
+    {
+      "id": "nutrition_planner",
+      "type": "Agent",
+      "label": "Nutrition Planner Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986eff5e31e7bbb7ef45a02",
+      "agent_type": "Sub-Agent"
+    },
+    {
+      "id": "training_program",
+      "type": "Agent",
+      "label": "Training Program Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f01214a9517b94c5d29b",
+      "agent_type": "Sub-Agent"
+    },
+    {
+      "id": "progress_analyzer",
+      "type": "Agent",
+      "label": "Progress Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f043a2547cc9271e7d5c",
+      "agent_type": "Independent"
+    },
+    {
+      "id": "report_generator",
+      "type": "Agent",
+      "label": "Report Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6986f065e31e7bbb7ef45a12",
+      "agent_type": "Independent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "plan_orchestrator_manager",
+      "label": "Client Intake Data"
+    },
+    {
+      "source": "plan_orchestrator_manager",
+      "target": "assessment_generator",
+      "label": "Delegate Assessment"
+    },
+    {
+      "source": "plan_orchestrator_manager",
+      "target": "nutrition_planner",
+      "label": "Delegate Nutrition"
+    },
+    {
+      "source": "plan_orchestrator_manager",
+      "target": "training_program",
+      "label": "Delegate Training"
+    },
+    {
+      "source": "assessment_generator",
+      "target": "output_node",
+      "label": "Assessment Results"
+    },
+    {
+      "source": "nutrition_planner",
+      "target": "output_node",
+      "label": "Nutrition Plan"
+    },
+    {
+      "source": "training_program",
+      "target": "output_node",
+      "label": "Training Program"
+    }
+  ],
+  "independent_agents": [
+    {
+      "agent_id": "6986f043a2547cc9271e7d5c",
+      "name": "Progress Analyzer Agent",
+      "trigger": "Analyze Progress button on Progress & Reports page"
+    },
+    {
+      "agent_id": "6986f065e31e7bbb7ef45a12",
+      "name": "Report Generator Agent",
+      "trigger": "Generate Report button on Progress & Reports page"
+    }
+  ],
+  "created_at": "2026-02-07T00:00:00Z",
+  "version": "1.0.0"
+}

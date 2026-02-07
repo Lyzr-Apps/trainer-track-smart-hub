@@ -1,0 +1,74 @@
+{
+  "workflow_created": true,
+  "agents": {
+    "plan_orchestrator_manager": {
+      "agent_id": "6986f02bf5a1ea08fb05f674",
+      "name": "Plan Orchestrator Manager",
+      "type": "Manager",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "6986efd395535c4535914076",
+        "6986eff5e31e7bbb7ef45a02",
+        "6986f01214a9517b94c5d29b"
+      ]
+    },
+    "assessment_generator_agent": {
+      "agent_id": "6986efd395535c4535914076",
+      "name": "Assessment Generator Agent",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.4,
+      "top_p": 1
+    },
+    "nutrition_planner_agent": {
+      "agent_id": "6986eff5e31e7bbb7ef45a02",
+      "name": "Nutrition Planner Agent",
+      "type": "Sub-Agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.5,
+      "top_p": 0.95
+    },
+    "training_program_agent": {
+      "agent_id": "6986f01214a9517b94c5d29b",
+      "name": "Training Program Agent",
+      "type": "Sub-Agent",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.4,
+      "top_p": 1
+    },
+    "progress_analyzer_agent": {
+      "agent_id": "6986f043a2547cc9271e7d5c",
+      "name": "Progress Analyzer Agent",
+      "type": "Independent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.4,
+      "top_p": 1
+    },
+    "report_generator_agent": {
+      "agent_id": "6986f065e31e7bbb7ef45a12",
+      "name": "Report Generator Agent",
+      "type": "Independent",
+      "provider": "OpenAI",
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "top_p": 1
+    }
+  },
+  "response_schemas": {
+    "assessment_generator_agent": "response_schemas/assessment_generator_agent_response.json",
+    "nutrition_planner_agent": "response_schemas/nutrition_planner_agent_response.json",
+    "training_program_agent": "response_schemas/training_program_agent_response.json",
+    "plan_orchestrator_manager": "response_schemas/plan_orchestrator_manager_response.json",
+    "progress_analyzer_agent": "response_schemas/progress_analyzer_agent_response.json",
+    "report_generator_agent": "response_schemas/report_generator_agent_response.json"
+  },
+  "created_at": "2026-02-07T00:00:00Z",
+  "status": "complete"
+}

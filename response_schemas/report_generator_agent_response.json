@@ -1,0 +1,179 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "6986f065e31e7bbb7ef45a12",
+  "agent_purpose": "report_generation",
+  "description": "Generates professionally formatted reports for PDF and Excel export",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "report_metadata": {
+        "report_id": "string",
+        "report_type": "string",
+        "generated_date": "string",
+        "client_name": "string",
+        "trainer_name": "string"
+      },
+      "executive_summary": {
+        "overview": "string",
+        "key_achievements": [
+          "string"
+        ],
+        "current_status": "string"
+      },
+      "client_profile": {
+        "demographics": {},
+        "initial_metrics": {},
+        "goals": [
+          "string"
+        ]
+      },
+      "plan_summary": {
+        "assessment_highlights": [
+          "string"
+        ],
+        "nutrition_overview": "string",
+        "training_overview": "string"
+      },
+      "progress_data": {
+        "duration": "string",
+        "weight_trend": "string",
+        "strength_gains": [
+          "string"
+        ],
+        "adherence_summary": "string"
+      },
+      "recommendations": [
+        "string"
+      ],
+      "next_review_date": "string",
+      "export_formats": {
+        "pdf_ready": "boolean",
+        "excel_ready": "boolean"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "report_metadata": {
+        "report_id": "WK2-Maria-001",
+        "report_type": "Weekly Progress Summary",
+        "generated_date": "2023-10-23",
+        "client_name": "Maria",
+        "trainer_name": "John Doe"
+      },
+      "executive_summary": {
+        "overview": "Maria has completed her second week and is showing excellent progress in her fitness journey. Her adherence to both her training and nutrition plans has been exemplary.",
+        "key_achievements": [
+          "Completed all scheduled workouts",
+          "Followed nutrition plan consistently",
+          "Achieved a weight loss of 0.5 kg"
+        ],
+        "current_status": "Maria is on track with her fitness goals and displaying high levels of commitment."
+      },
+      "client_profile": {
+        "demographics": {},
+        "initial_metrics": {},
+        "goals": [
+          "Weight loss",
+          "Increased stamina",
+          "Improved overall health"
+        ]
+      },
+      "plan_summary": {
+        "assessment_highlights": [
+          "High adherence to workout schedule",
+          "Strong commitment to nutrition"
+        ],
+        "nutrition_overview": "Maria followed her nutrition plan with high accuracy.",
+        "training_overview": "Completed all workouts as per the program."
+      },
+      "progress_data": {
+        "duration": "2 weeks",
+        "weight_trend": "Loss of 0.5 kg this week",
+        "strength_gains": [
+          "Improved endurance as evident from completed workouts"
+        ],
+        "adherence_summary": "Maria demonstrated high adherence to her fitness plan."
+      },
+      "recommendations": [
+        "Continue with the current plan and maintain the same level of commitment"
+      ],
+      "next_review_date": "2023-10-30",
+      "export_formats": {
+        "pdf_ready": true,
+        "excel_ready": true
+      }
+    },
+    "metadata": {
+      "agent_name": "Report Generator Agent",
+      "timestamp": "2023-10-23T10:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:01:03.974744",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "report_metadata": {
+        "report_id": "WK2-Maria-001",
+        "report_type": "Weekly Progress Summary",
+        "generated_date": "2023-10-23",
+        "client_name": "Maria",
+        "trainer_name": "John Doe"
+      },
+      "executive_summary": {
+        "overview": "Maria has completed her second week and is showing excellent progress in her fitness journey. Her adherence to both her training and nutrition plans has been exemplary.",
+        "key_achievements": [
+          "Completed all scheduled workouts",
+          "Followed nutrition plan consistently",
+          "Achieved a weight loss of 0.5 kg"
+        ],
+        "current_status": "Maria is on track with her fitness goals and displaying high levels of commitment."
+      },
+      "client_profile": {
+        "demographics": {},
+        "initial_metrics": {},
+        "goals": [
+          "Weight loss",
+          "Increased stamina",
+          "Improved overall health"
+        ]
+      },
+      "plan_summary": {
+        "assessment_highlights": [
+          "High adherence to workout schedule",
+          "Strong commitment to nutrition"
+        ],
+        "nutrition_overview": "Maria followed her nutrition plan with high accuracy.",
+        "training_overview": "Completed all workouts as per the program."
+      },
+      "progress_data": {
+        "duration": "2 weeks",
+        "weight_trend": "Loss of 0.5 kg this week",
+        "strength_gains": [
+          "Improved endurance as evident from completed workouts"
+        ],
+        "adherence_summary": "Maria demonstrated high adherence to her fitness plan."
+      },
+      "recommendations": [
+        "Continue with the current plan and maintain the same level of commitment"
+      ],
+      "next_review_date": "2023-10-30",
+      "export_formats": {
+        "pdf_ready": true,
+        "excel_ready": true
+      }
+    },
+    "metadata": {
+      "agent_name": "Report Generator Agent",
+      "timestamp": "2023-10-23T10:00:00Z"
+    }
+  },
+  "test_passed": true
+}

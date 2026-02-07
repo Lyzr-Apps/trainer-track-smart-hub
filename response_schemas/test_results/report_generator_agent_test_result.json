@@ -1,0 +1,68 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "6986f065e31e7bbb7ef45a12",
+  "test_message": "Generate professional report summary for Maria: Week 2 progress, weight loss 0.5kg, high adherence, all workouts completed, nutrition plan followed",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-07T08:01:03.974123",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "report_metadata": {
+        "report_id": "WK2-Maria-001",
+        "report_type": "Weekly Progress Summary",
+        "generated_date": "2023-10-23",
+        "client_name": "Maria",
+        "trainer_name": "John Doe"
+      },
+      "executive_summary": {
+        "overview": "Maria has completed her second week and is showing excellent progress in her fitness journey. Her adherence to both her training and nutrition plans has been exemplary.",
+        "key_achievements": [
+          "Completed all scheduled workouts",
+          "Followed nutrition plan consistently",
+          "Achieved a weight loss of 0.5 kg"
+        ],
+        "current_status": "Maria is on track with her fitness goals and displaying high levels of commitment."
+      },
+      "client_profile": {
+        "demographics": {},
+        "initial_metrics": {},
+        "goals": [
+          "Weight loss",
+          "Increased stamina",
+          "Improved overall health"
+        ]
+      },
+      "plan_summary": {
+        "assessment_highlights": [
+          "High adherence to workout schedule",
+          "Strong commitment to nutrition"
+        ],
+        "nutrition_overview": "Maria followed her nutrition plan with high accuracy.",
+        "training_overview": "Completed all workouts as per the program."
+      },
+      "progress_data": {
+        "duration": "2 weeks",
+        "weight_trend": "Loss of 0.5 kg this week",
+        "strength_gains": [
+          "Improved endurance as evident from completed workouts"
+        ],
+        "adherence_summary": "Maria demonstrated high adherence to her fitness plan."
+      },
+      "recommendations": [
+        "Continue with the current plan and maintain the same level of commitment"
+      ],
+      "next_review_date": "2023-10-30",
+      "export_formats": {
+        "pdf_ready": true,
+        "excel_ready": true
+      }
+    },
+    "metadata": {
+      "agent_name": "Report Generator Agent",
+      "timestamp": "2023-10-23T10:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"report_metadata\": {\n      \"report_id\": \"WK2-Maria-001\",\n      \"report_type\": \"Weekly Progress Summary\",\n      \"generated_date\": \"2023-10-23\",\n      \"client_name\": \"Maria\",\n      \"trainer_name\": \"John Doe\"\n    },\n    \"executive_summary\": {\n      \"overview\": \"Maria has completed her second week and is showing excellent progress in her fitness journey. Her adherence to both her training and nutrition plans has been exemplary.\",\n      \"key_achievements\": [\n        \"Completed all scheduled workouts\",\n        \"Followed nutrition plan consistently\",\n        \"Achieved a weight loss of 0.5 kg\"\n      ],\n      \"current_status\": \"Maria is on track with her fitness goals and displaying high levels of commitment.\"\n    },\n    \"client_profile\": {\n      \"demographics\": {},\n      \"initial_metrics\": {},\n      \"goals\": [\"Weight loss\", \"Increased stamina\", \"Improved overall health\"]\n    },\n    \"plan_summary\": {\n      \"assessment_highlights\": [\"High adherence to workout schedule\", \"Strong commitment to nutrition\"],\n      \"nutrition_overview\": \"Maria followed her nutrition plan with high accuracy.\",\n      \"training_overview\": \"Completed all workouts as per the program.\"\n    },\n    \"progress_data\": {\n      \"duration\": \"2 weeks\",\n      \"weight_trend\": \"Loss of 0.5 kg this week\",\n      \"strength_gains\": [\"Improved endurance as evident from completed workouts\"],\n      \"adherence_summary\": \"Maria demonstrated high adherence to her fitness plan.\"\n    },\n    \"recommendations\": [\"Continue with the current plan and maintain the same level of commitment\"],\n    \"next_review_date\": \"2023-10-30\",\n    \"export_formats\": {\n      \"pdf_ready\": true,\n      \"excel_ready\": true\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Report Generator Agent\",\n    \"timestamp\": \"2023-10-23T10:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,39 @@
+{
+  "agent_name": "Assessment Generator Agent",
+  "agent_id": "6986efd395535c4535914076",
+  "test_message": "Analyze fitness assessment for: Age 32, Female, Weight 68kg, Height 165cm, Activity Level: Sedentary, Medical Conditions: None, Goal: Weight loss 8kg in 12 weeks",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-07T07:59:52.085498",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "bmi": 24.98,
+      "bmi_category": "Normal",
+      "fitness_level": "Sedentary",
+      "short_term_goals": [
+        "Initiate a consistent exercise routine",
+        "Adjust diet to create a healthy calorie deficit",
+        "Lose initial 2-3kg in the first month"
+      ],
+      "long_term_goals": [
+        "Achieve 8kg weight loss in 12 weeks",
+        "Maintain a regular fitness regimen",
+        "Improve overall body composition and fitness level"
+      ],
+      "medical_considerations": [],
+      "fitness_readiness": "Ready to begin fitness program",
+      "recommendations": [
+        "Start with light activities such as walking or swimming",
+        "Incorporate strength training exercises gradually",
+        "Monitor progress regularly and adjust plan as needed"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Assessment Generator Agent",
+      "timestamp": "2023-11-25T00:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"bmi\": 24.98,\n    \"bmi_category\": \"Normal\",\n    \"fitness_level\": \"Sedentary\",\n    \"short_term_goals\": [\n      \"Initiate a consistent exercise routine\",\n      \"Adjust diet to create a healthy calorie deficit\",\n      \"Lose initial 2-3kg in the first month\"\n    ],\n    \"long_term_goals\": [\n      \"Achieve 8kg weight loss in 12 weeks\",\n      \"Maintain a regular fitness regimen\",\n      \"Improve overall body composition and fitness level\"\n    ],\n    \"medical_considerations\": [],\n    \"fitness_readiness\": \"Ready to begin fitness program\",\n    \"recommendations\": [\n      \"Start with light activities such as walking or swimming\",\n      \"Incorporate strength training exercises gradually\",\n      \"Monitor progress regularly and adjust plan as needed\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Assessment Generator Agent\",\n    \"timestamp\": \"2023-11-25T00:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,108 @@
+{
+  "agent_name": "Plan Orchestrator Manager",
+  "agent_id": "6986f02bf5a1ea08fb05f674",
+  "agent_purpose": "fitness_plan_orchestration",
+  "description": "Coordinates sub-agents to create comprehensive integrated fitness plans",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "plan_id": "string",
+      "client_summary": {
+        "name": "string",
+        "goals": [
+          "string"
+        ],
+        "timeline": "string"
+      },
+      "assessment": {
+        "bmi": "number",
+        "fitness_level": "string",
+        "readiness": "string"
+      },
+      "nutrition": {
+        "daily_calories": "number",
+        "macros": {
+          "protein": "string",
+          "carbs": "string",
+          "fats": "string"
+        },
+        "meal_plan_summary": "string"
+      },
+      "training": {
+        "program_type": "string",
+        "duration_weeks": "number",
+        "sessions_per_week": "number"
+      },
+      "integrated_recommendations": [
+        "string"
+      ],
+      "next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "sub_agents_executed": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "plan_id": "abc123xyz",
+      "client_summary": {
+        "name": "John Doe",
+        "goals": [
+          "lose weight",
+          "increase strength"
+        ],
+        "timeline": "12 weeks"
+      },
+      "assessment": {
+        "bmi": 27.5,
+        "fitness_level": "intermediate",
+        "readiness": "ready"
+      },
+      "nutrition": {
+        "daily_calories": 2200,
+        "macros": {
+          "protein": "30%",
+          "carbs": "40%",
+          "fats": "30%"
+        },
+        "meal_plan_summary": "High protein, balanced carbs and fats"
+      },
+      "training": {
+        "program_type": "strength and cardio",
+        "duration_weeks": 12,
+        "sessions_per_week": 4
+      },
+      "integrated_recommendations": [
+        "Maintain hydration",
+        "Monitor heart rate during cardio sessions"
+      ],
+      "next_steps": [
+        "Follow the meal plan closely for best results",
+        "Track progress every 4 weeks"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Plan Orchestrator Manager",
+      "timestamp": "2023-10-01T12:34:56Z",
+      "sub_agents_executed": [
+        "Assessment Generator Agent",
+        "Nutrition Planner Agent",
+        "Training Program Agent"
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:59:43.393931",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "I have created a comprehensive fitness plan for Maria, which includes her BMI assessment, personalized nutrition plan, and a tailored 12-week workout program. The plan also provides integrated recommendations and suggested next steps to achieve her weight loss goals and improve her overall fitness level.\n\nHere's an overview of Maria's fitness plan:\n\n- **Client Summary:**\n  - **Name:** Maria\n  - **Goals:** Lose 8 kg in 12 weeks, enhance fitness level, improve nutritional habits\n  - **Timeline:** 12 weeks\n\n- **Assessment:**\n  - **BMI:** 24.98 (Normal)\n  - **Fitness Level:** Sedentary\n  - **Readiness:** Maria is ready to begin a fitness program with consideration for her sedentary lifestyle.\n\n- **Nutrition:**\n  - **Daily Calories:** 1476 kcal/day\n  - **Macros:** Protein: 120g, Carbs: 150g, Fats: 49g\n  - **Meal Plan Summary:** High protein vegetarian meal plan with a caloric deficit for weight loss, emphasizing plant-based proteins and balanced macronutrients.\n\n- **Training:**\n  - **Program Type:** Upper/Lower Split with Strength and Endurance Focus\n  - **Duration:** 12 weeks\n  - **Sessions per Week:** 4\n\n- **Integrated Recommendations:**\n  - Track daily caloric and macro intake.\n  - Adjust portion sizes.\n  - Maintain hydration.\n  - Gradual progression in weight and intensity.\n  - Weekly weigh-ins.\n\n- **Next Steps:**\n  - Begin the workout program with introductory fitness assessment.\n  - Follow the nutritional plan with meal timing suggestions.\n  - Perform weekly check-ins.\n  - Modify workouts based on physical response.\n\nThe full details of Maria's plan are saved in the artifact titled \"Maria's Comprehensive Fitness Plan.\" Let me know if there's anything else you need!"
+  },
+  "test_passed": false
+}

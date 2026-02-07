@@ -1,0 +1,346 @@
+{
+  "agent_name": "Training Program Agent",
+  "agent_id": "6986f01214a9517b94c5d29b",
+  "agent_purpose": "training_program_design",
+  "description": "Creates progressive 12-week workout plans with detailed exercise prescriptions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "program_overview": {
+        "duration_weeks": "number",
+        "training_split": "string",
+        "sessions_per_week": "number",
+        "focus": "string"
+      },
+      "weekly_structure": [
+        {
+          "week": "number",
+          "focus": "string",
+          "workouts": [
+            {
+              "day": "string",
+              "workout_type": "string",
+              "exercises": [
+                {
+                  "name": "string",
+                  "sets": "number",
+                  "reps": "string",
+                  "rest_seconds": "number",
+                  "notes": "string"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "progression_strategy": "string",
+      "equipment_required": [
+        "string"
+      ],
+      "safety_notes": [
+        "string"
+      ],
+      "modifications": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "program_overview": {
+        "duration_weeks": 12,
+        "training_split": "full body",
+        "sessions_per_week": 4,
+        "focus": "weight loss"
+      },
+      "weekly_structure": [
+        {
+          "week": 1,
+          "focus": "Adaptation",
+          "workouts": [
+            {
+              "day": "Monday",
+              "workout_type": "Full Body",
+              "exercises": [
+                {
+                  "name": "Dumbbell Squats",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Keep chest up, knees behind toes"
+                },
+                {
+                  "name": "Resistance Band Rows",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Squeeze shoulder blades at the top"
+                },
+                {
+                  "name": "Dumbbell Overhead Press",
+                  "sets": 3,
+                  "reps": "10",
+                  "rest_seconds": 60,
+                  "notes": "Engage core to maintain balance"
+                }
+              ]
+            },
+            {
+              "day": "Wednesday",
+              "workout_type": "Full Body",
+              "exercises": [
+                {
+                  "name": "Resistance Band Deadlifts",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Hinge at the hips, flat back"
+                },
+                {
+                  "name": "Dumbbell Bench Press",
+                  "sets": 3,
+                  "reps": "10",
+                  "rest_seconds": 60,
+                  "notes": "Lower weights to chest level"
+                },
+                {
+                  "name": "Plank",
+                  "sets": 3,
+                  "reps": "30 seconds hold",
+                  "rest_seconds": 60,
+                  "notes": "Maintain a straight line from head to heels"
+                }
+              ]
+            },
+            {
+              "day": "Friday",
+              "workout_type": "Full Body",
+              "exercises": [
+                {
+                  "name": "Dumbbell Lunges",
+                  "sets": 3,
+                  "reps": "10 per leg",
+                  "rest_seconds": 60,
+                  "notes": "Step forward, knee not beyond toes"
+                },
+                {
+                  "name": "Resistance Band Chest Flyes",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Keep elbows slightly bent"
+                },
+                {
+                  "name": "Russian Twists",
+                  "sets": 3,
+                  "reps": "15 per side",
+                  "rest_seconds": 60,
+                  "notes": "Twist torso, keep feet off the ground"
+                }
+              ]
+            },
+            {
+              "day": "Saturday",
+              "workout_type": "Full Body",
+              "exercises": [
+                {
+                  "name": "Resistance Band Squat to Press",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Explode upward into press"
+                },
+                {
+                  "name": "Dumbbell Bent Over Row",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Hinge at hips, flat back, pull elbows up"
+                },
+                {
+                  "name": "Leg Raises",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Keep core tight, lift legs to 90 degrees"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "progression_strategy": "Increase reps by 2 each week and advance to heavier dumbbells as strength allows.",
+      "equipment_required": [
+        "dumbbells",
+        "resistance bands"
+      ],
+      "safety_notes": [
+        "Always maintain good posture to prevent injuries.",
+        "Focus on controlled movements rather than speed to enhance form and effectiveness.",
+        "Warm up with dynamic stretches and cool down with static stretches before and after workouts."
+      ],
+      "modifications": [
+        "If exercises are too difficult, reduce weight or reps as needed.",
+        "For knee discomfort during squats or lunges, reduce range of motion."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Training Program Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:00:30.702300",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "program_overview": {
+        "duration_weeks": 12,
+        "training_split": "full body",
+        "sessions_per_week": 4,
+        "focus": "weight loss"
+      },
+      "weekly_structure": [
+        {
+          "week": 1,
+          "focus": "Adaptation",
+          "workouts": [
+            {
+              "day": "Monday",
+              "workout_type": "Full Body",
+              "exercises": [
+                {
+                  "name": "Dumbbell Squats",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Keep chest up, knees behind toes"
+                },
+                {
+                  "name": "Resistance Band Rows",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Squeeze shoulder blades at the top"
+                },
+                {
+                  "name": "Dumbbell Overhead Press",
+                  "sets": 3,
+                  "reps": "10",
+                  "rest_seconds": 60,
+                  "notes": "Engage core to maintain balance"
+                }
+              ]
+            },
+            {
+              "day": "Wednesday",
+              "workout_type": "Full Body",
+              "exercises": [
+                {
+                  "name": "Resistance Band Deadlifts",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Hinge at the hips, flat back"
+                },
+                {
+                  "name": "Dumbbell Bench Press",
+                  "sets": 3,
+                  "reps": "10",
+                  "rest_seconds": 60,
+                  "notes": "Lower weights to chest level"
+                },
+                {
+                  "name": "Plank",
+                  "sets": 3,
+                  "reps": "30 seconds hold",
+                  "rest_seconds": 60,
+                  "notes": "Maintain a straight line from head to heels"
+                }
+              ]
+            },
+            {
+              "day": "Friday",
+              "workout_type": "Full Body",
+              "exercises": [
+                {
+                  "name": "Dumbbell Lunges",
+                  "sets": 3,
+                  "reps": "10 per leg",
+                  "rest_seconds": 60,
+                  "notes": "Step forward, knee not beyond toes"
+                },
+                {
+                  "name": "Resistance Band Chest Flyes",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Keep elbows slightly bent"
+                },
+                {
+                  "name": "Russian Twists",
+                  "sets": 3,
+                  "reps": "15 per side",
+                  "rest_seconds": 60,
+                  "notes": "Twist torso, keep feet off the ground"
+                }
+              ]
+            },
+            {
+              "day": "Saturday",
+              "workout_type": "Full Body",
+              "exercises": [
+                {
+                  "name": "Resistance Band Squat to Press",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Explode upward into press"
+                },
+                {
+                  "name": "Dumbbell Bent Over Row",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Hinge at hips, flat back, pull elbows up"
+                },
+                {
+                  "name": "Leg Raises",
+                  "sets": 3,
+                  "reps": "12",
+                  "rest_seconds": 60,
+                  "notes": "Keep core tight, lift legs to 90 degrees"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "progression_strategy": "Increase reps by 2 each week and advance to heavier dumbbells as strength allows.",
+      "equipment_required": [
+        "dumbbells",
+        "resistance bands"
+      ],
+      "safety_notes": [
+        "Always maintain good posture to prevent injuries.",
+        "Focus on controlled movements rather than speed to enhance form and effectiveness.",
+        "Warm up with dynamic stretches and cool down with static stretches before and after workouts."
+      ],
+      "modifications": [
+        "If exercises are too difficult, reduce weight or reps as needed.",
+        "For knee discomfort during squats or lunges, reduce range of motion."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Training Program Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

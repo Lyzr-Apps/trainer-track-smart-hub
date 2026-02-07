@@ -1,0 +1,93 @@
+{
+  "agent_name": "Assessment Generator Agent",
+  "agent_id": "6986efd395535c4535914076",
+  "agent_purpose": "fitness_assessment",
+  "description": "Analyzes client biometrics to calculate BMI, identify short-term/long-term goals, and assess fitness readiness",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "bmi": "number",
+      "bmi_category": "string",
+      "fitness_level": "string",
+      "short_term_goals": [
+        "string"
+      ],
+      "long_term_goals": [
+        "string"
+      ],
+      "medical_considerations": [
+        "any"
+      ],
+      "fitness_readiness": "string",
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "bmi": 24.98,
+      "bmi_category": "Normal",
+      "fitness_level": "Sedentary",
+      "short_term_goals": [
+        "Initiate a consistent exercise routine",
+        "Adjust diet to create a healthy calorie deficit",
+        "Lose initial 2-3kg in the first month"
+      ],
+      "long_term_goals": [
+        "Achieve 8kg weight loss in 12 weeks",
+        "Maintain a regular fitness regimen",
+        "Improve overall body composition and fitness level"
+      ],
+      "medical_considerations": [],
+      "fitness_readiness": "Ready to begin fitness program",
+      "recommendations": [
+        "Start with light activities such as walking or swimming",
+        "Incorporate strength training exercises gradually",
+        "Monitor progress regularly and adjust plan as needed"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Assessment Generator Agent",
+      "timestamp": "2023-11-25T00:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T07:59:52.086001",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "bmi": 24.98,
+      "bmi_category": "Normal",
+      "fitness_level": "Sedentary",
+      "short_term_goals": [
+        "Initiate a consistent exercise routine",
+        "Adjust diet to create a healthy calorie deficit",
+        "Lose initial 2-3kg in the first month"
+      ],
+      "long_term_goals": [
+        "Achieve 8kg weight loss in 12 weeks",
+        "Maintain a regular fitness regimen",
+        "Improve overall body composition and fitness level"
+      ],
+      "medical_considerations": [],
+      "fitness_readiness": "Ready to begin fitness program",
+      "recommendations": [
+        "Start with light activities such as walking or swimming",
+        "Incorporate strength training exercises gradually",
+        "Monitor progress regularly and adjust plan as needed"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Assessment Generator Agent",
+      "timestamp": "2023-11-25T00:00:00Z"
+    }
+  },
+  "test_passed": true
+}
